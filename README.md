@@ -35,7 +35,6 @@ req, err := http.NewRequestWithContext(ctx, http.MethodGet, "https://api.example
 if err != nil {
     return nil, err
 }
-req.Header.Set("Accept", "application/json")
 req.Header.Set("Authorization", "Bearer "+token)
 
 resp, err := http.DefaultClient.Do(req)
